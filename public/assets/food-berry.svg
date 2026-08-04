@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" shape-rendering="crispEdges" role="img" aria-label="Pixel art berry bowl">
+  <polygon fill="#382f32" points="8,6 12,6 12,4 16,4 16,7 20,7 20,5 24,5 24,9 26,9 26,15 29,15 29,20 27,20 27,26 24,26 24,29 8,29 8,27 6,27 6,23 4,23 4,20 2,20 2,15 6,15 6,10 8,10"/>
+  <polygon fill="#5ebd68" points="10,7 13,7 13,6 15,6 15,10 12,10 12,12 8,12 8,11 10,11"/>
+  <polygon fill="#39955d" points="19,9 21,9 21,7 23,7 23,10 25,10 25,13 21,13 21,11 19,11"/>
+  <polygon fill="#ef7865" points="8,11 13,11 13,13 15,13 15,18 13,18 13,20 8,20 8,18 6,18 6,13 8,13"/>
+  <polygon fill="#d94f58" points="17,10 22,10 22,12 24,12 24,17 22,17 22,19 17,19 17,17 15,17 15,12 17,12"/>
+  <polygon fill="#ff9a78" points="11,8 16,8 16,10 18,10 18,15 16,15 16,17 11,17 11,15 9,15 9,10 11,10"/>
+  <rect x="11" y="10" width="2" height="2" fill="#ffe0ad"/>
+  <rect x="18" y="12" width="2" height="2" fill="#ffd0a0"/>
+  <rect x="8" y="13" width="2" height="2" fill="#ffd0a0"/>
+  <rect x="4" y="17" width="23" height="3" fill="#382f32"/>
+  <rect x="6" y="19" width="19" height="3" fill="#f7c85e"/>
+  <polygon fill="#e89545" points="7,22 24,22 24,25 22,25 22,27 10,27 10,25 8,25"/>
+  <rect x="10" y="22" width="12" height="2" fill="#ffe47b"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Momo pixel pet" shape-rendering="crispEdges">
+  <rect x="18" y="59" width="28" height="3" fill="#5b4a43" opacity=".35"/>
+  <polygon points="31,13 31,8 28,8 28,5 33,5 33,9 36,9 36,13" fill="#3d4942"/>
+  <polygon points="32,7 34,3 39,3 39,7 36,10 32,10" fill="#5db67c"/>
+  <polygon points="30,8 27,5 23,5 24,9 29,11" fill="#ef7e69"/>
+  <polygon points="20,20 14,16 8,17 5,21 5,29 9,34 16,35 20,30" fill="#4c403d"/>
+  <polygon points="18,22 13,19 9,20 8,23 9,29 14,32 18,30" fill="#f3c75f"/>
+  <rect x="10" y="23" width="6" height="5" fill="#ef856c"/>
+  <polygon points="44,20 50,16 56,17 59,21 59,29 55,34 48,35 44,30" fill="#4c403d"/>
+  <polygon points="46,22 51,19 55,20 56,23 55,29 50,32 46,30" fill="#f3c75f"/>
+  <rect x="48" y="23" width="6" height="5" fill="#ef856c"/>
+  <polygon points="23,13 41,13 41,15 46,15 46,19 49,19 49,47 46,47 46,54 41,54 41,58 23,58 23,55 18,55 18,48 15,48 15,20 18,20 18,16 23,16" fill="#4c403d"/>
+  <polygon points="24,16 40,16 40,18 44,18 44,22 46,22 46,45 43,45 43,51 39,51 39,54 25,54 25,52 21,52 21,46 18,46 18,22 21,22 21,18 24,18" fill="#f6cf65"/>
+  <rect x="23" y="17" width="12" height="3" fill="#ffe793"/>
+  <polygon points="23,34 41,34 41,38 44,38 44,49 40,49 40,53 24,53 24,50 20,50 20,39 23,39" fill="#fff0b2"/>
+  <rect x="22" y="27" width="5" height="6" fill="#493e3c"/><rect x="37" y="27" width="5" height="6" fill="#493e3c"/>
+  <rect x="23" y="28" width="2" height="2" fill="#fff"/><rect x="38" y="28" width="2" height="2" fill="#fff"/>
+  <rect x="16" y="35" width="7" height="5" fill="#f18b70"/><rect x="41" y="35" width="7" height="5" fill="#f18b70"/>
+  <rect x="30" y="34" width="4" height="3" fill="#4a3f3d"/><rect x="28" y="38" width="3" height="2" fill="#4a3f3d"/><rect x="33" y="38" width="3" height="2" fill="#4a3f3d"/><rect x="31" y="40" width="3" height="2" fill="#4a3f3d"/>
+  <rect x="30" y="44" width="4" height="8" fill="#5ead81"/><rect x="26" y="43" width="5" height="3" fill="#5ead81"/><rect x="34" y="43" width="5" height="3" fill="#5ead81"/>
+  <polygon points="20,50 14,51 12,56 15,59 26,59 27,54" fill="#4c403d"/><polygon points="21,52 16,53 15,56 18,57 25,57 25,54" fill="#f3c75f"/>
+  <polygon points="44,50 50,51 52,56 49,59 38,59 37,54" fill="#4c403d"/><polygon points="43,52 48,53 49,56 46,57 39,57 39,54" fill="#f3c75f"/>
+</svg>
